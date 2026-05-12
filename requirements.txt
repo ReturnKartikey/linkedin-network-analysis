@@ -1,0 +1,8 @@
+pandas
+networkx
+matplotlib
+numpy
+seaborn
+plotly
+openpyxl
+pytest
